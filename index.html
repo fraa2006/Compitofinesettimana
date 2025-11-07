@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricerca Lavori</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="Index.js"></script>
+</head>
+<body>
+    <h1>Cerca Offerte di Lavoro</h1>
+
+    <div>
+        <label for="locationInput">Posizione Geografica:</label>
+        <input type="text" id="locationInput" placeholder="es. US, London">
+    </div>
+    
+    <br>
+
+    <div>
+        <label for="titleInput">Titolo Lavorativo:</label>
+        <input type="text" id="titleInput" placeholder="es. Developer, Marketing">
+    </div>
+
+    <br>
+    
+    <button id="searchButton">Cerca</button>
+
+    <hr>
+    
+    <h2>Risultati</h2>
+    <div id="resultsContainer">
+        <p>Nessun risultato. Fai una ricerca.</p>
+    </div>
+</body>
+</html>
